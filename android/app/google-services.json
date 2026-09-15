@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1069439795484",
+    "project_id": "cuaca-c9952",
+    "storage_bucket": "cuaca-c9952.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069439795484:android:0c5987dbbd5337a94f7ad9",
+        "android_client_info": {
+          "package_name": "com.example.cuaca"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1069439795484-crdr918trjbjc5ludrek5rtrerp827g0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmkgalNSbDPgC2H_GA7oTojmmwvmi4Qjg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1069439795484-crdr918trjbjc5ludrek5rtrerp827g0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
